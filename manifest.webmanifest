@@ -1,9 +1,1 @@
-{
-  "name": "Hán Tự – Học chữ Hán",
-  "short_name": "Hán Tự",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#eff5ee",
-  "theme_color": "#173d35",
-  "lang": "vi"
-}
+{"name":"YUWEN · 语文","short_name":"YUWEN","start_url":"./","display":"standalone","theme_color":"#174b38","background_color":"#edf3eb","lang":"vi"}
